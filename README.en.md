@@ -4,7 +4,7 @@
 
 [**▶ Open online**](https://hauzi4ek.github.io/Hauz-Audio-Studio/) · [Русский](README.md) · version 1.1
 
-![Editor: waveform, selection and markers](docs/screenshots/01-editor.png)
+![Editor: waveform, selection and markers](01-editor.png)
 
 Record from your microphone, edit, reduce noise, equalize, adjust loudness and export to WAV or FLAC. All processing happens on your device: the app makes no network requests and uses no third-party libraries.
 
@@ -25,7 +25,7 @@ Record from your microphone, edit, reduce noise, equalize, adjust loudness and e
 - Waveform, spectrogram, or both.
 - Linear or logarithmic frequency scale, 60 / 90 / 120 dB range.
 
-![Waveform and spectrogram](docs/screenshots/02-spectrogram.png)
+![Waveform and spectrogram](02-spectrogram.png)
 
 **Processing**
 - 5-band parametric EQ with low and high cut and real-time preview.
@@ -36,7 +36,7 @@ Record from your microphone, edit, reduce noise, equalize, adjust loudness and e
 - Noise gate.
 - Re-applying the same effect replaces the previous pass instead of stacking (optional).
 
-![Equalizer](docs/screenshots/03-equalizer.png)
+![Equalizer](03-equalizer.png)
 
 **Saving**
 - Export to WAV (16-bit, 24-bit, 32-bit float) and FLAC (16-bit and 24-bit).
@@ -47,7 +47,7 @@ Record from your microphone, edit, reduce noise, equalize, adjust loudness and e
 - Remappable keyboard shortcuts that work with any keyboard layout.
 - Built-in diagnostics (Файл → Диагностика…) for microphone problems.
 
-![Keyboard shortcut settings](docs/screenshots/04-hotkeys.png)
+![Keyboard shortcut settings](04-hotkeys.png)
 
 ## Running it
 
