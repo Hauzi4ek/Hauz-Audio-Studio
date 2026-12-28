@@ -2,7 +2,7 @@
 
 **An audio editor that runs in your browser: a single HTML file with no installation, no sign-up and no audio uploads.**
 
-[**▶ Open online**](https://hauzi4ek.github.io.github.io/Hauz-Audio-Studio/) · [Русский](README.md) · version 1.1
+[**▶ Open online**](https://hauzi4ek.github.io/Hauz-Audio-Studio/) · [Русский](README.md) · version 1.1
 
 ![Editor: waveform, selection and markers](docs/screenshots/01-editor.png)
 
