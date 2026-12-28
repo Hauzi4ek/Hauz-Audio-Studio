@@ -2,7 +2,7 @@
 
 **Аудиоредактор в браузере — один HTML-файл, без установки, без регистрации и без отправки звука куда-либо.**
 
-[**▶ Открыть онлайн**](https://hauzi4ek.github.io.github.io/Hauz-Audio-Studio/) · [English](README.en.md) · версия 1.1
+[**▶ Открыть онлайн**](https://hauzi4ek.github.io/Hauz-Audio-Studio/) · [English](README.en.md) · версия 1.1
 
 ![Редактор: волна, выделение и метки](docs/screenshots/01-editor.png)
 
